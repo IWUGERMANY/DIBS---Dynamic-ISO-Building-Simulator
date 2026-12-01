@@ -1,0 +1,18 @@
+test_all_documented_codes_roundtrip_as_physical_integers (test_bre_capacitance.BRECapacitanceTests.test_all_documented_codes_roundtrip_as_physical_integers) ... ok
+test_explicit_numeric_output_with_future_pandas_replace_behavior (test_bre_capacitance.BRECapacitanceTests.test_explicit_numeric_output_with_future_pandas_replace_behavior) ... ok
+test_missing_first_mapping_call_is_caught_before_export (test_bre_capacitance.BRECapacitanceTests.test_missing_first_mapping_call_is_caught_before_export) ... ok
+test_numeric_codes_from_excel_or_r_are_translated (test_bre_capacitance.BRECapacitanceTests.test_numeric_codes_from_excel_or_r_are_translated) ... ok
+test_processed_capacities_are_not_accepted_as_raw_construction_codes (test_bre_capacitance.BRECapacitanceTests.test_processed_capacities_are_not_accepted_as_raw_construction_codes) ... ok
+test_restored_preprocessor_is_python_and_warning_import_is_public (test_bre_capacitance.BRECapacitanceTests.test_restored_preprocessor_is_python_and_warning_import_is_public) ... ok
+test_unknown_or_missing_codes_block_export (test_bre_capacitance.BRECapacitanceTests.test_unknown_or_missing_codes_block_export) ... ok
+test_decisions_never_select_a_mode_with_opposite_temperature_difference (test_fractional_setpoint_control.SetpointControlTests.test_decisions_never_select_a_mode_with_opposite_temperature_difference) ... ok
+test_equality_and_numerical_tolerance (test_fractional_setpoint_control.SetpointControlTests.test_equality_and_numerical_tolerance) ... ok
+test_fractional_false_heating_and_cooling_regressions (test_fractional_setpoint_control.SetpointControlTests.test_fractional_false_heating_and_cooling_regressions) ... ok
+test_import_is_repository_source (test_fractional_setpoint_control.SetpointControlTests.test_import_is_repository_source) ... ok
+test_integer_threshold_has_no_artificial_rounding_deadband (test_fractional_setpoint_control.SetpointControlTests.test_integer_threshold_has_no_artificial_rounding_deadband) ... ok
+test_real_rc_solver_preserves_demand_signs (test_fractional_setpoint_control.SetpointControlTests.test_real_rc_solver_preserves_demand_signs) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.108s
+
+OK

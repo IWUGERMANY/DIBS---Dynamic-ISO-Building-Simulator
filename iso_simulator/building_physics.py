@@ -20,6 +20,10 @@ import supply_system
 import emission_system
 
 
+# Numerical tolerance only; do not round physical temperatures before control.
+DEMAND_TEMPERATURE_TOLERANCE_C = 1e-9
+
+
 class Building(object):
     """
     Sets the parameters of the building.
@@ -569,10 +573,10 @@ class Building(object):
 
         # If the air temperature is less or greater than the set temperature,
         # there is a heating/cooling load
-        if round(self.t_air, 1) < self.t_set_heating:
+        if self.t_air < self.t_set_heating - DEMAND_TEMPERATURE_TOLERANCE_C:
             self.has_heating_demand = True
             self.has_cooling_demand = False
-        elif round(self.t_air, 1) > self.t_set_cooling:
+        elif self.t_air > self.t_set_cooling + DEMAND_TEMPERATURE_TOLERANCE_C:
             self.has_cooling_demand = True
             self.has_heating_demand = False
         else:
