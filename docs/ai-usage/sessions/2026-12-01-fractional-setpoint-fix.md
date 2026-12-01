@@ -24,3 +24,8 @@ Rollback by normal revert. Git mapping: containing fix commit, hash to be
 recorded only after it exists. Commands: source reads, unittest discover,
 diff check, source-controlled Git operations. Original failed PowerShell script
 invocation had a quoting/parser error and changed no files; rerun correctly.
+
+Published fix commit 92e09cf, branch pushed normally. Draft PR:
+https://github.com/IWUGERMANY/DIBS---Dynamic-ISO-Building-Simulator/pull/14
+No merge or release performed. Source parity proof efd7ddf is pushed to
+test/core-control-candidate in the private verification repository.
